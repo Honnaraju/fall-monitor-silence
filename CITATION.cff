@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite this repository."
+title: "Code and results: Why did the monitor stay silent? Explaining and repairing missed falls in pose-based monitoring"
+type: software
+version: "1.0.0"
+date-released: 2026-12-31
+authors:
+  - name: "Honnaraju B"
+    orcid: "https://orcid.org/0009-0005-8108-3745"
+    affiliation: "Nitte Meenakshi Institute of Technology, Nitte (Deemed to be University)"
+  - family-names: "Chittapur"
+    given-names: "Govindraj"
+    orcid: "https://orcid.org/0000-0001-9106-8673"
+    affiliation: "Basaveshwar Engineering College"

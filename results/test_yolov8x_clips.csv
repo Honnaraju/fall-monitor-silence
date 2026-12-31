@@ -1,0 +1,171 @@
+dataset,subject,clip,lie_s,kind,group,A,C,RF
+CAUCAFall (test),Subject.1,Subject.1_Fall_backwards,,fall,fall to floor,2.5,2.8000000000000003,0.40000000000000036
+CAUCAFall (test),Subject.1,Subject.1_Fall_forward,,fall,fall to floor,2.2,2.7,2.1000000000000005
+CAUCAFall (test),Subject.1,Subject.1_Fall_left,,fall,fall to floor,1.2,2.4000000000000004,0.9000000000000004
+CAUCAFall (test),Subject.1,Subject.1_Fall_right,,fall,fall to floor,2.3999999999999995,2.6999999999999997,0.0
+CAUCAFall (test),Subject.1,Subject.1_Fall_sitting,,fall,fall to floor,3.5,5.1,4.5
+CAUCAFall (test),Subject.1,Subject.1_Hop,,adl,"daily, other",0.0,0.0,0.0
+CAUCAFall (test),Subject.1,Subject.1_Kneel,,adl,"daily, other",0.5,0.5,3.2
+CAUCAFall (test),Subject.1,Subject.1_Pick_up_object,,adl,"daily, other",0.40000000000000036,1.2000000000000002,0.0
+CAUCAFall (test),Subject.1,Subject.1_Sit_down,,adl,"daily, other",0.5999999999999996,0.5999999999999996,0.0
+CAUCAFall (test),Subject.1,Subject.1_Walk,,adl,"daily, other",0.0,0.0,1.8999999999999995
+CAUCAFall (test),Subject.10,Subject.10_Fall_backwards,,fall,fall to floor,9.5,9.7,0.0
+CAUCAFall (test),Subject.10,Subject.10_Fall_forward,,fall,fall to floor,8.3,10.2,8.7
+CAUCAFall (test),Subject.10,Subject.10_Fall_left,,fall,fall to floor,5.5,7.8,0.0
+CAUCAFall (test),Subject.10,Subject.10_Fall_right,,fall,fall to floor,4.9,6.2,2.0
+CAUCAFall (test),Subject.10,Subject.10_Fall_sitting,,fall,fall to floor,6.6000000000000005,7.700000000000001,0.0
+CAUCAFall (test),Subject.10,Subject.10_Hop,,adl,"daily, other",0.0,0.0,0.0
+CAUCAFall (test),Subject.10,Subject.10_Kneel,,adl,"daily, other",2.1,3.6,3.5
+CAUCAFall (test),Subject.10,Subject.10_Pick_up_object,,adl,"daily, other",7.4,8.0,7.199999999999999
+CAUCAFall (test),Subject.10,Subject.10_Sit_down,,adl,"daily, other",0.0,0.0,0.7000000000000002
+CAUCAFall (test),Subject.10,Subject.10_Walk,,adl,"daily, other",0.0,0.0,0.0
+CAUCAFall (test),Subject.2,Subject.2_Fall_backwards,,fall,fall to floor,0.0,0.20000000000000018,0.3000000000000007
+CAUCAFall (test),Subject.2,Subject.2_Fall_forward,,fall,fall to floor,4.1,4.1,3.2
+CAUCAFall (test),Subject.2,Subject.2_Fall_left,,fall,fall to floor,2.5000000000000004,3.9000000000000004,0.40000000000000036
+CAUCAFall (test),Subject.2,Subject.2_Fall_right,,fall,fall to floor,5.0,5.6,1.4999999999999996
+CAUCAFall (test),Subject.2,Subject.2_Fall_sitting,,fall,fall to floor,0.8999999999999999,1.1999999999999997,2.3
+CAUCAFall (test),Subject.2,Subject.2_Hop,,adl,"daily, other",0.0,0.0,1.2000000000000002
+CAUCAFall (test),Subject.2,Subject.2_Kneel,,adl,"daily, other",0.0,0.0,0.0
+CAUCAFall (test),Subject.2,Subject.2_Pick_up_object,,adl,"daily, other",5.1,5.1,1.6000000000000005
+CAUCAFall (test),Subject.2,Subject.2_Sit_down,,adl,"daily, other",0.0,0.0,1.0
+CAUCAFall (test),Subject.2,Subject.2_Walk,,adl,"daily, other",0.0,0.0,0.0
+CAUCAFall (test),Subject.3,Subject.3_Fall_backwards,,fall,fall to floor,4.799999999999999,4.799999999999999,3.799999999999999
+CAUCAFall (test),Subject.3,Subject.3_Fall_forward,,fall,fall to floor,2.6999999999999993,3.8999999999999995,2.5999999999999996
+CAUCAFall (test),Subject.3,Subject.3_Fall_left,,fall,fall to floor,2.2,3.7,2.3
+CAUCAFall (test),Subject.3,Subject.3_Fall_right,,fall,fall to floor,0.29999999999999893,7.9,0.0
+CAUCAFall (test),Subject.3,Subject.3_Fall_sitting,,fall,fall to floor,1.4000000000000004,6.6,0.10000000000000009
+CAUCAFall (test),Subject.3,Subject.3_Hop,,adl,"daily, other",0.0,0.0,0.0
+CAUCAFall (test),Subject.3,Subject.3_Kneel,,adl,"daily, other",0.30000000000000027,0.30000000000000027,1.3999999999999986
+CAUCAFall (test),Subject.3,Subject.3_Pick_up_object,,adl,"daily, other",3.0,3.8,2.5000000000000004
+CAUCAFall (test),Subject.3,Subject.3_Sit_down,,adl,"daily, other",1.0,1.0,1.5999999999999996
+CAUCAFall (test),Subject.3,Subject.3_Walk,,adl,"daily, other",0.0,0.0,0.0
+CAUCAFall (test),Subject.4,Subject.4_Fall_backwards,,fall,fall to floor,6.0,6.0,5.1
+CAUCAFall (test),Subject.4,Subject.4_Fall_forward,,fall,fall to floor,7.500000000000001,7.500000000000001,6.300000000000001
+CAUCAFall (test),Subject.4,Subject.4_Fall_left,,fall,fall to floor,2.0,5.5,0.0
+CAUCAFall (test),Subject.4,Subject.4_Fall_right,,fall,fall to floor,0.0,0.0,3.0
+CAUCAFall (test),Subject.4,Subject.4_Fall_sitting,,fall,fall to floor,0.0,0.0,0.0
+CAUCAFall (test),Subject.4,Subject.4_Hop,,adl,"daily, other",0.0,0.0,0.0
+CAUCAFall (test),Subject.4,Subject.4_Kneel,,adl,"daily, other",0.0,0.0,0.5
+CAUCAFall (test),Subject.4,Subject.4_Pick_up_object,,adl,"daily, other",0.0,0.0,0.0
+CAUCAFall (test),Subject.4,Subject.4_Sit_down,,adl,"daily, other",0.7999999999999998,0.7999999999999998,0.2999999999999998
+CAUCAFall (test),Subject.4,Subject.4_Walk,,adl,"daily, other",0.0,0.0,0.0
+CAUCAFall (test),Subject.5,Subject.5_Fall_backwards,,fall,fall to floor,8.0,8.0,0.09999999999999964
+CAUCAFall (test),Subject.5,Subject.5_Fall_forward,,fall,fall to floor,6.800000000000001,7.4,6.2
+CAUCAFall (test),Subject.5,Subject.5_Fall_left,,fall,fall to floor,8.5,9.700000000000001,0.20000000000000018
+CAUCAFall (test),Subject.5,Subject.5_Fall_right,,fall,fall to floor,7.6000000000000005,7.6000000000000005,6.1000000000000005
+CAUCAFall (test),Subject.5,Subject.5_Fall_sitting,,fall,fall to floor,8.7,8.7,8.100000000000001
+CAUCAFall (test),Subject.5,Subject.5_Hop,,adl,"daily, other",0.0,0.0,0.5999999999999996
+CAUCAFall (test),Subject.5,Subject.5_Kneel,,adl,"daily, other",0.20000000000000107,0.20000000000000107,0.0
+CAUCAFall (test),Subject.5,Subject.5_Pick_up_object,,adl,"daily, other",4.1,4.1,0.0
+CAUCAFall (test),Subject.5,Subject.5_Sit_down,,adl,"daily, other",1.4000000000000004,1.4000000000000004,0.2999999999999998
+CAUCAFall (test),Subject.5,Subject.5_Walk,,adl,"daily, other",0.0,0.0,0.0
+CAUCAFall (test),Subject.6,Subject.6_Fall_backwards,,fall,fall to floor,0.0,0.8999999999999995,3.1999999999999993
+CAUCAFall (test),Subject.6,Subject.6_Fall_forward,,fall,fall to floor,6.4,6.4,5.1
+CAUCAFall (test),Subject.6,Subject.6_Fall_left,,fall,fall to floor,4.800000000000001,9.4,5.9
+CAUCAFall (test),Subject.6,Subject.6_Fall_right,,fall,fall to floor,7.9,7.9,5.6000000000000005
+CAUCAFall (test),Subject.6,Subject.6_Fall_sitting,,fall,fall to floor,8.4,8.4,7.6000000000000005
+CAUCAFall (test),Subject.6,Subject.6_Hop,,adl,"daily, other",0.0,0.0,1.3999999999999995
+CAUCAFall (test),Subject.6,Subject.6_Kneel,,adl,"daily, other",0.0,0.0,0.0
+CAUCAFall (test),Subject.6,Subject.6_Pick_up_object,,adl,"daily, other",4.699999999999999,4.699999999999999,1.2999999999999998
+CAUCAFall (test),Subject.6,Subject.6_Sit_down,,adl,"daily, other",0.5999999999999996,1.2999999999999998,2.6999999999999997
+CAUCAFall (test),Subject.6,Subject.6_Walk,,adl,"daily, other",0.0,0.0,0.7000000000000002
+CAUCAFall (test),Subject.7,Subject.7_Fall_backwards,,fall,fall to floor,7.8,7.9,6.4
+CAUCAFall (test),Subject.7,Subject.7_Fall_forward,,fall,fall to floor,5.4,6.2,4.8
+CAUCAFall (test),Subject.7,Subject.7_Fall_left,,fall,fall to floor,7.4,7.4,0.0
+CAUCAFall (test),Subject.7,Subject.7_Fall_right,,fall,fall to floor,2.799999999999999,5.8999999999999995,2.5999999999999996
+CAUCAFall (test),Subject.7,Subject.7_Fall_sitting,,fall,fall to floor,6.800000000000001,6.9,0.19999999999999973
+CAUCAFall (test),Subject.7,Subject.7_Hop,,adl,"daily, other",0.0,0.0,0.0
+CAUCAFall (test),Subject.7,Subject.7_Kneel,,adl,"daily, other",2.1,2.4,1.0
+CAUCAFall (test),Subject.7,Subject.7_Pick_up_object,,adl,"daily, other",2.5999999999999996,2.5999999999999996,1.0999999999999996
+CAUCAFall (test),Subject.7,Subject.7_Sit_down,,adl,"daily, other",0.0,0.0,0.09999999999999964
+CAUCAFall (test),Subject.7,Subject.7_Walk,,adl,"daily, other",0.0,0.0,0.0
+CAUCAFall (test),Subject.8,Subject.8_Fall_backwards,,fall,fall to floor,6.9,7.4,5.2
+CAUCAFall (test),Subject.8,Subject.8_Fall_forward,,fall,fall to floor,3.4,3.9,3.4
+CAUCAFall (test),Subject.8,Subject.8_Fall_left,,fall,fall to floor,7.5,8.1,2.5
+CAUCAFall (test),Subject.8,Subject.8_Fall_right,,fall,fall to floor,4.3999999999999995,8.9,0.0
+CAUCAFall (test),Subject.8,Subject.8_Fall_sitting,,fall,fall to floor,7.8,8.3,7.6
+CAUCAFall (test),Subject.8,Subject.8_Hop,,adl,"daily, other",0.0,0.0,0.0
+CAUCAFall (test),Subject.8,Subject.8_Kneel,,adl,"daily, other",0.5999999999999996,1.7000000000000002,3.2
+CAUCAFall (test),Subject.8,Subject.8_Pick_up_object,,adl,"daily, other",6.499999999999999,10.1,6.6
+CAUCAFall (test),Subject.8,Subject.8_Sit_down,,adl,"daily, other",0.0,0.5,0.8000000000000007
+CAUCAFall (test),Subject.8,Subject.8_Walk,,adl,"daily, other",0.0,0.0,0.0
+CAUCAFall (test),Subject.9,Subject.9_Fall_backwards,,fall,fall to floor,9.1,9.9,2.1999999999999993
+CAUCAFall (test),Subject.9,Subject.9_Fall_forward,,fall,fall to floor,5.1,5.1,4.0
+CAUCAFall (test),Subject.9,Subject.9_Fall_left,,fall,fall to floor,7.500000000000001,8.700000000000001,7.000000000000001
+CAUCAFall (test),Subject.9,Subject.9_Fall_right,,fall,fall to floor,7.1000000000000005,7.1000000000000005,5.800000000000001
+CAUCAFall (test),Subject.9,Subject.9_Fall_sitting,,fall,fall to floor,7.8999999999999995,7.8999999999999995,7.299999999999999
+CAUCAFall (test),Subject.9,Subject.9_Hop,,adl,"daily, other",0.0,0.0,3.0999999999999996
+CAUCAFall (test),Subject.9,Subject.9_Kneel,,adl,"daily, other",0.0,0.0,0.0
+CAUCAFall (test),Subject.9,Subject.9_Pick_up_object,,adl,"daily, other",0.5999999999999996,0.5999999999999996,0.0
+CAUCAFall (test),Subject.9,Subject.9_Sit_down,,adl,"daily, other",1.1999999999999997,1.1999999999999997,1.6
+CAUCAFall (test),Subject.9,Subject.9_Walk,,adl,"daily, other",0.0,0.0,0.5999999999999996
+URFD (test),-,fall-01,1.6,fall,fall to floor,0.3999999999999999,1.0,1.0999999999999996
+URFD (test),-,fall-02,1.3666666666666667,fall,fall to floor,1.6,1.6,1.0
+URFD (test),-,fall-03,1.2666666666666666,fall,fall to floor,0.09999999999999964,1.0999999999999996,0.8999999999999995
+URFD (test),-,fall-04,1.7666666666666666,fall,fall to floor,1.4000000000000001,2.3,1.9000000000000001
+URFD (test),-,fall-05,1.4333333333333331,fall,fall to floor,1.2999999999999998,1.2999999999999998,1.0
+URFD (test),-,fall-06,2.0,fall,fall to floor,1.0999999999999996,1.9,1.4999999999999998
+URFD (test),-,fall-07,1.4,fall,fall to floor,1.6999999999999997,1.6999999999999997,1.0
+URFD (test),-,fall-08,1.0666666666666669,fall,fall to floor,0.7999999999999998,1.9,1.0
+URFD (test),-,fall-09,1.1666666666666667,fall,fall to floor,1.3999999999999995,1.3999999999999995,0.7999999999999998
+URFD (test),-,fall-10,2.033333333333333,fall,fall to floor,2.8,2.8,2.0999999999999996
+URFD (test),-,fall-11,1.7333333333333334,fall,fall to floor,1.5,2.0999999999999996,1.4
+URFD (test),-,fall-12,1.8666666666666667,fall,fall to floor,1.7000000000000002,2.4000000000000004,1.5
+URFD (test),-,fall-13,0.4,fall,fall to floor,0.8999999999999999,0.8999999999999999,0.09999999999999964
+URFD (test),-,fall-14,0.5333333333333333,fall,fall to floor,1.2,1.2,0.8999999999999999
+URFD (test),-,fall-15,0.4666666666666667,fall,fall to floor,0.8999999999999999,0.8999999999999999,0.09999999999999964
+URFD (test),-,fall-16,0.3,fall,fall to floor,0.9,0.9,0.5
+URFD (test),-,fall-17,0.2333333333333333,fall,fall to floor,0.20000000000000018,0.7000000000000002,0.0
+URFD (test),-,fall-18,0.6666666666666666,fall,fall to floor,1.3,1.3,0.9000000000000001
+URFD (test),-,fall-19,1.5333333333333334,fall,fall to floor,0.0,0.19999999999999996,0.3999999999999999
+URFD (test),-,fall-20,2.1,fall,fall to floor,0.5000000000000002,0.8,1.4
+URFD (test),-,fall-21,0.1666666666666666,fall,fall to floor,0.0,0.30000000000000004,0.0
+URFD (test),-,fall-22,0.7666666666666667,fall,fall to floor,1.2000000000000002,1.2000000000000002,1.0
+URFD (test),-,fall-23,0.6333333333333333,fall,fall to floor,0.09999999999999987,0.7999999999999998,0.0
+URFD (test),-,fall-24,0.6333333333333333,fall,fall to floor,0.5,1.2,0.8999999999999999
+URFD (test),-,fall-25,0.3666666666666666,fall,fall to floor,0.10000000000000009,0.40000000000000036,0.0
+URFD (test),-,fall-26,0.6333333333333333,fall,fall to floor,0.5,1.2,1.1
+URFD (test),-,fall-27,0.4,fall,fall to floor,0.0,0.10000000000000009,0.0
+URFD (test),-,fall-28,0.3333333333333333,fall,fall to floor,0.6000000000000001,0.9000000000000001,0.5
+URFD (test),-,fall-29,0.7,fall,fall to floor,0.30000000000000027,0.9000000000000004,0.10000000000000009
+URFD (test),-,fall-30,0.5333333333333333,fall,fall to floor,0.3999999999999999,1.1999999999999997,1.0999999999999999
+URFD (test),-,adl-01,0.0,adl,"daily, other",0.0,0.0,0.2999999999999998
+URFD (test),-,adl-02,0.0,adl,"daily, other",0.0,0.0,0.0
+URFD (test),-,adl-03,0.0,adl,"daily, other",0.0,0.0,0.2999999999999998
+URFD (test),-,adl-04,0.0,adl,"daily, other",1.2999999999999998,1.2999999999999998,0.0
+URFD (test),-,adl-05,0.0,adl,"daily, other",0.8999999999999999,0.8999999999999999,0.0
+URFD (test),-,adl-06,0.0,adl,"daily, other",1.0,1.0,0.0
+URFD (test),-,adl-07,0.0,adl,"daily, other",0.0,0.0,0.0
+URFD (test),-,adl-08,0.0,adl,"daily, other",0.0,0.0,0.0
+URFD (test),-,adl-09,0.0,adl,"daily, other",0.0,0.0,0.0
+URFD (test),-,adl-10,3.3666666666666667,adl,"daily, lying",2.1000000000000005,2.8000000000000007,4.5
+URFD (test),-,adl-11,3.3666666666666667,adl,"daily, lying",0.0,2.3000000000000007,2.1000000000000005
+URFD (test),-,adl-12,0.0,adl,"daily, other",0.0,0.0,0.8999999999999995
+URFD (test),-,adl-13,0.0,adl,"daily, other",0.0,0.0,0.0
+URFD (test),-,adl-14,0.0,adl,"daily, other",0.0,0.0,0.0
+URFD (test),-,adl-15,0.0,adl,"daily, other",0.0,0.0,0.0
+URFD (test),-,adl-16,0.0,adl,"daily, other",0.2999999999999998,0.2999999999999998,1.4000000000000004
+URFD (test),-,adl-17,0.0,adl,"daily, other",1.5,1.5,0.5
+URFD (test),-,adl-18,0.0,adl,"daily, other",0.0,0.0,0.0
+URFD (test),-,adl-19,0.0,adl,"daily, other",0.0,0.7999999999999998,0.7999999999999998
+URFD (test),-,adl-20,0.0,adl,"daily, other",0.0,0.0,0.0
+URFD (test),-,adl-21,2.033333333333333,adl,"daily, lying",0.0,0.20000000000000018,1.4000000000000004
+URFD (test),-,adl-22,2.4,adl,"daily, lying",0.0,0.0,1.7999999999999998
+URFD (test),-,adl-23,2.533333333333333,adl,"daily, lying",0.0,0.0,2.5
+URFD (test),-,adl-24,0.0,adl,"daily, other",0.0,0.0,0.0
+URFD (test),-,adl-25,0.0,adl,"daily, other",0.0,0.0,0.0
+URFD (test),-,adl-26,0.0,adl,"daily, other",0.0,0.0,0.0
+URFD (test),-,adl-27,0.0,adl,"daily, other",0.0,0.0,0.0
+URFD (test),-,adl-28,0.0,adl,"daily, other",0.19999999999999973,0.19999999999999973,0.0
+URFD (test),-,adl-29,0.0,adl,"daily, other",0.0,0.0,0.0
+URFD (test),-,adl-30,6.033333333333333,adl,"daily, lying",1.2000000000000002,2.7,3.6999999999999993
+URFD (test),-,adl-31,2.533333333333333,adl,"daily, lying",1.2999999999999998,4.800000000000001,4.4
+URFD (test),-,adl-32,2.6,adl,"daily, lying",0.10000000000000053,2.7,2.6999999999999997
+URFD (test),-,adl-33,2.1666666666666665,adl,"daily, lying",0.5,2.0999999999999996,2.8
+URFD (test),-,adl-34,2.333333333333333,adl,"daily, lying",2.4,4.5,3.1999999999999997
+URFD (test),-,adl-35,3.6,adl,"daily, lying",2.7,4.8999999999999995,5.3
+URFD (test),-,adl-36,3.7,adl,"daily, lying",0.1999999999999993,0.1999999999999993,2.4000000000000004
+URFD (test),-,adl-37,2.7,adl,"daily, lying",0.0,0.0,1.299999999999999
+URFD (test),-,adl-38,4.7,adl,"daily, lying",1.7000000000000002,1.7000000000000002,5.4
+URFD (test),-,adl-39,2.566666666666667,adl,"daily, lying",0.9000000000000004,1.7999999999999998,2.6000000000000005
+URFD (test),-,adl-40,2.3666666666666667,adl,"daily, lying",1.6999999999999993,1.6999999999999993,2.4000000000000004
